@@ -1,6 +1,6 @@
 ### Hi, I'm Deepak 👋
 
-Tech Lead at **[Agenda Boa](https://agendaboa.com.br)**, where I build mobile products used by hundreds of thousands of small businesses in Brazil. I have 10+ years of experience across Flutter, Android, iOS and Firebase.
+Tech Lead at **[Agenda Boa](https://agendaboa.com)**. I have 10+ years of experience across Flutter, Android, iOS and Firebase.
 
 - 📦 I maintain **[intercom_flutter](https://pub.dev/packages/intercom_flutter)**, the Flutter plugin for Intercom: 266k+ downloads, 160/160 pub.dev score
 - 🎥 I explain system design and AI concepts with interactive visualizations on **System Thinking Playground** ([YouTube](https://www.youtube.com/@deepakdroid))
@@ -8,8 +8,8 @@ Tech Lead at **[Agenda Boa](https://agendaboa.com.br)**, where I build mobile pr
 
 ### 🛠️ Tech
 
-**Mobile:** Flutter · Dart · Android · iOS
-**Backend:** Firebase · Python REST APIs
+**Mobile:** Flutter · Dart · Android · iOS<br>
+**Backend:** Firebase · Python REST APIs<br>
 **Other:** System design · CI/CD · AI-assisted development
 
 ### 🧰 Tools I've built
@@ -27,6 +27,7 @@ Tech Lead at **[Agenda Boa](https://agendaboa.com.br)**, where I build mobile pr
 If my packages help you or your company, consider sponsoring:
 
 [![Sponsor](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa?logo=githubsponsors&style=for-the-badge)](https://github.com/sponsors/deepak786)
+[![PayPal](https://img.shields.io/badge/PayPal-Donate-00457C?logo=paypal&style=for-the-badge)](https://paypal.me/deepakdroid)
 <a href="https://www.buymeacoffee.com/deepakdroid" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="28"></a>
 
 <img src="https://github-readme-stats.vercel.app/api?username=deepak786&count_private=true&show_icons=true" />
