@@ -2,9 +2,9 @@
 
 Tech Lead at **[Agenda Boa](https://agendaboa.com)**. I have 10+ years of experience across Flutter, Android, iOS and Firebase.
 
-- 📦 I maintain **[intercom_flutter](https://pub.dev/packages/intercom_flutter)**, the Flutter plugin for Intercom: 266k+ downloads, 160/160 pub.dev score
+- 📦 I maintain **[intercom_flutter](https://pub.dev/packages/intercom_flutter)**, the Flutter plugin for Intercom: 265k+ monthly downloads, 160/160 pub.dev score
 - 🎥 I explain system design and AI concepts with interactive visualizations on **System Thinking Playground** ([YouTube](https://www.youtube.com/@deepakdroid))
-- 💼 Open to freelance work: Flutter apps, Intercom integration and mobile architecture
+- 💼 Open to freelance work: software consulting, architecture and code reviews, Flutter apps and Intercom integration
 
 ### 🛠️ Tech
 
