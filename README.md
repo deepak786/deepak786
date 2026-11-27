@@ -1,33 +1,32 @@
-### Hi there 👋, How are you?
-<br/>
+### Hi, I'm Deepak 👋
 
-I'm a Software developer who is passionate to learn and love to create new things. I have 6+ years of experince in development. I love to write technical articles and share the knowledge with others.
-<br/>
+Tech Lead at **[Agenda Boa](https://agendaboa.com.br)**, where I build mobile products used by hundreds of thousands of small businesses in Brazil. I have 10+ years of experience across Flutter, Android, iOS and Firebase.
 
-### #android #java #flutter #dart #firebase #kotlin
+- 📦 I maintain **[intercom_flutter](https://pub.dev/packages/intercom_flutter)**, the Flutter plugin for Intercom: 266k+ downloads, 160/160 pub.dev score
+- 🎥 I explain system design and AI concepts with interactive visualizations on **System Thinking Playground** ([YouTube](https://www.youtube.com/@deepakdroid))
+- 💼 Open to freelance work: Flutter apps, Intercom integration and mobile architecture
 
+### 🛠️ Tech
 
-## Stats
-<img src="https://github-readme-stats.vercel.app/api?username=deepak786&count_private=true&theme=default&show_icons=true" /> 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=deepak786"/>
+**Mobile:** Flutter · Dart · Android · iOS
+**Backend:** Firebase · Python REST APIs
+**Other:** System design · CI/CD · AI-assisted development
 
-## Checkout the below tools
+### 🧰 Tools I've built
 
-- [Indian Id Validator](https://deepak786.github.io/in_validator_demo/#/)
-- [Password Generator](https://deepak786.github.io/generate-password/#/)
+- [Indian ID Validator](https://deepak786.github.io/in_validator_demo/#/), which validates PAN, Aadhaar and more
 - [Color Parser](https://deepak786.github.io/demo-color-parser/#/)
+- [Password Generator](https://deepak786.github.io/generate-password/#/)
 
-## Contact Me
-- [LinkedIn](https://www.linkedin.com/in/deepakdroid/)
-- [Medium](https://deepakdroid.medium.com/)
-- [Stackoverflow](https://stackoverflow.com/users/3452078/deepak-goyal)
+### 📫 Connect
 
-Let's connect. Send me a message if you need any help from me.
-<br/>
-Don't hesitate to buy me a coffee.
-<br/>
-<a href="https://www.buymeacoffee.com/deepakdroid" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" width="150px"></a>
+[LinkedIn](https://www.linkedin.com/in/deepakdroid/) · [Blog](https://deepakdroid.xyz) · [Medium](https://deepakdroid.medium.com/) · [Stack Overflow](https://stackoverflow.com/users/3452078/deepak-goyal)
 
-<br/><br/>
+### ❤️ Support my open-source work
 
-![Visitors](https://visitor-badge.glitch.me/badge?page_id=deepak786.deepak786)
+If my packages help you or your company, consider sponsoring:
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa?logo=githubsponsors&style=for-the-badge)](https://github.com/sponsors/deepak786)
+<a href="https://www.buymeacoffee.com/deepakdroid" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="28"></a>
+
+<img src="https://github-readme-stats.vercel.app/api?username=deepak786&count_private=true&show_icons=true" />
